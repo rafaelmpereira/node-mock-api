@@ -1,0 +1,58 @@
+[
+  {
+    "matricula": "80202135",
+    "turnoId": "1",
+    "dtInicio": "22/01/2025",
+    "dtFim": "11/12/2025"
+  },
+  {
+    "matricula": "80202135",
+    "turnoId": "2",
+    "dtInicio": "12/12/2025",
+    "dtFim": "31/12/2026"
+  },
+  {
+    "matricula": "80202135",
+    "turnoId": "3",
+    "dtInicio": "01/01/2026",
+    "dtFim": "31/12/2026"
+  },
+
+  {
+    "matricula": "83214421",
+    "turnoId": "1",
+    "dtInicio": "01/02/2025",
+    "dtFim": "30/06/2025"
+  },
+  {
+    "matricula": "83214421",
+    "turnoId": "2",
+    "dtInicio": "01/07/2025",
+    "dtFim": "31/12/2025"
+  },
+  {
+    "matricula": "83214421",
+    "turnoId": "3",
+    "dtInicio": "01/01/2026",
+    "dtFim": "31/12/2026"
+  },
+
+  {
+    "matricula": "81302124",
+    "turnoId": "1",
+    "dtInicio": "15/03/2025",
+    "dtFim": "30/09/2025"
+  },
+  {
+    "matricula": "81302124",
+    "turnoId": "2",
+    "dtInicio": "01/10/2025",
+    "dtFim": "31/03/2026"
+  },
+  {
+    "matricula": "81302124",
+    "turnoId": "3",
+    "dtInicio": "01/04/2026",
+    "dtFim": "31/12/2026"
+  }
+]
